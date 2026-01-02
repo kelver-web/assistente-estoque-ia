@@ -52,30 +52,37 @@ E receba respostas **claras, organizadas e em português brasileiro.**
 cd assistente-estoque-ia
 
 2️⃣ Crie e ative um ambiente virtual
--> python -m venv venv
--> source venv/bin/activate   **Linux / macOS**
--> venv\Scripts\activate      **Windows**
+-> python -m venv venv  
+
+-> source venv/bin/activate **Linux / macOS**  
+
+-> venv\Scripts\activate **Windows**  
 
 3️⃣ Instale as dependências
--> pip install -r requirements.txt
+-> pip install -r requirements.txt  
 
-4️⃣ Configure a chave da API do Google Gemini
--> Crie um arquivo .env na raiz do projeto:
+4️⃣ Configure a chave da API do Google Gemini  
+
+-> Crie um arquivo .env na raiz do projeto:  
+
     - cole esse trecho dentro dele -> GOOGLE_API_KEY=SUACHAVEAQUI
     - coloque sua chave de api do google genai.
     - A chave pode ser obtida em:
     - https://aistudio.google.com/
     - faça pesquisa de como criar uma, caso não tenha familiaridade.
 
-▶️ Executando o Projeto
--> streamlit run app.py
--> O aplicativo estará disponível em:
+▶️ Executando o Projeto  
+
+-> streamlit run app.py  
+
+-> O aplicativo estará disponível em:  
+
     - http://localhost:8501
 ---
 
 # 🧠 Modelos Gemini Disponíveis
 ---
--> O usuário pode escolher o modelo diretamente pela interface:
+-> O usuário pode escolher o modelo diretamente pela interface:  
 
 gemini-2.5-flash ⚡ (rápido e econômico)
 
@@ -87,14 +94,14 @@ gemini-3-pro-preview
 
 gemini-3-preview
 
--> Para uso diário e gratuito, recomenda-se:
+-> Para uso diário e gratuito, recomenda-se:  
 
 **gemini-2.5-flash**
 ---
 
 # 📊 Banco de Dados
 ---
--> O sistema utiliza um banco SQLite (estoque.db), acessado via LangChain:
+-> O sistema utiliza um banco SQLite (estoque.db), acessado via LangChain:  
 
 Produtos
 
